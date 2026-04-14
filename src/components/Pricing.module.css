@@ -70,6 +70,7 @@
   font-weight: 700;
   color: var(--primary);
   line-height: 1;
+  background: transparent;
 }
 
 .starting {

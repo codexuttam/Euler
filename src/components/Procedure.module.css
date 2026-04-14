@@ -19,10 +19,10 @@
   font-family: var(--font-heading);
   font-size: 5rem;
   font-weight: 700;
-  color: var(--soft-pink);
+  color: #f0f4f8; /* Softer luxurious light gray */
   margin-bottom: -1.5rem;
   line-height: 1;
-  opacity: 0.8;
+  opacity: 1;
 }
 
 .step h3 {

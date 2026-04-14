@@ -5,17 +5,20 @@
 
 .imageContainer {
   margin-top: 5rem;
-  border-radius: 8px; /* Sharper, more premium edges */
+  border-radius: 8px;
   overflow: hidden;
   box-shadow: var(--shadow-lg);
-  display: inline-block;
+  display: block;
+  width: 100%;
   max-width: 100%;
   border: 1px solid rgba(0,0,0,0.05);
 }
 
 .image {
   display: block;
-  object-fit: cover;
+  width: 100% !important;
+  height: auto !important;
+  object-fit: contain;
   transition: transform 0.8s cubic-bezier(0.165, 0.84, 0.44, 1);
 }
 
