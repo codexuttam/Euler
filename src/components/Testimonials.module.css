@@ -1,58 +1,81 @@
 .section {
   background-color: var(--white);
+  padding: 10rem 1.5rem;
 }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-  gap: 2rem;
-  margin-top: 4rem;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 3rem;
+  margin-top: 6rem;
 }
 
 .card {
-  background: var(--soft-pink);
-  padding: 2.5rem;
-  border-radius: 20px;
+  background: var(--bg-light);
+  padding: 3.5rem 2.5rem;
+  border-radius: 4px;
   display: flex;
   flex-direction: column;
+  transition: var(--transition);
+  border: 1px solid rgba(0,0,0,0.03);
+}
+
+.card:hover {
+  background: var(--white);
+  box-shadow: var(--shadow-md);
+  border-color: var(--soft-pink);
 }
 
 .rating {
-  margin-bottom: 1.5rem;
+  margin-bottom: 2rem;
+  font-size: 0.9rem;
 }
 
 .text {
-  font-size: 1.1rem;
+  font-size: 1.15rem;
   font-style: italic;
   color: var(--text-dark);
-  margin-bottom: 2rem;
+  margin-bottom: 3rem;
   flex-grow: 1;
+  line-height: 1.8;
 }
 
 .author {
   display: flex;
   align-items: center;
-  gap: 1rem;
+  gap: 1.2rem;
 }
 
 .avatar {
   background: var(--primary);
   color: var(--white);
-  width: 50px;
-  height: 50px;
+  width: 55px;
+  height: 55px;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
   font-weight: 700;
-  font-size: 1.2rem;
+  font-size: 1.3rem;
+  box-shadow: 0 4px 10px rgba(0, 33, 71, 0.2);
 }
 
 .name {
-  font-size: 1.1rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--primary);
 }
 
 .role {
   font-size: 0.85rem;
-  color: var(--text-gray);
+  color: var(--accent);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 6rem 1.2rem;
+  }
 }

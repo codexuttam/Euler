@@ -1,29 +1,38 @@
 .section {
   background-color: var(--white);
+  padding: 10rem 1.5rem;
 }
 
 .imageContainer {
-  margin-top: 3rem;
-  border-radius: 20px;
+  margin-top: 5rem;
+  border-radius: 8px; /* Sharper, more premium edges */
   overflow: hidden;
   box-shadow: var(--shadow-lg);
   display: inline-block;
   max-width: 100%;
+  border: 1px solid rgba(0,0,0,0.05);
 }
 
 .image {
   display: block;
   object-fit: cover;
-  transition: transform 0.5s ease;
+  transition: transform 0.8s cubic-bezier(0.165, 0.84, 0.44, 1);
 }
 
-.image:hover {
-  transform: scale(1.02);
+.imageContainer:hover .image {
+  transform: scale(1.03);
 }
 
 .caption {
-  margin-top: 2rem;
+  margin-top: 3rem;
   color: var(--text-gray);
-  font-size: 0.9rem;
-  font-style: italic;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 6rem 1.2rem;
+  }
 }

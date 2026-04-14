@@ -7,11 +7,12 @@
   top: 0;
   left: 0;
   right: 0;
-  z-index: 100;
-  background-color: rgba(255, 255, 255, 0.9);
-  backdrop-filter: blur(10px);
-  padding: 1rem 0;
-  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  z-index: 1000;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(15px);
+  padding: 1.5rem 0;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
+  transition: var(--transition);
 }
 
 .navContent {
@@ -22,51 +23,78 @@
 
 .logo {
   font-family: var(--font-heading);
-  font-size: 1.5rem;
+  font-size: 1.8rem;
   font-weight: 700;
   color: var(--primary);
-  letter-spacing: 2px;
+  letter-spacing: 3px;
+  text-decoration: none;
+}
+
+.navLinks .btn {
+  padding: 0.8rem 2rem;
+  font-size: 0.8rem;
 }
 
 .footer {
-  background-color: var(--primary);
+  background-color: var(--bg-dark);
   color: var(--white);
-  padding: 4rem 1.5rem 8rem 1.5rem; /* Extra bottom padding for sticky CTA */
+  padding: 8rem 1.5rem 10rem 1.5rem;
 }
 
 .footerLogo {
   font-family: var(--font-heading);
-  font-size: 2rem;
-  margin-bottom: 1rem;
-  letter-spacing: 3px;
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: 5px;
+  color: var(--white);
 }
 
 .footer p {
-  opacity: 0.7;
-  font-size: 0.9rem;
+  opacity: 0.6;
+  font-size: 1rem;
+  max-width: 600px;
+  margin: 0 auto 3rem auto;
 }
 
 .footerLinks {
-  margin-top: 2rem;
+  margin-top: 4rem;
   display: flex;
   justify-content: center;
-  gap: 2rem;
+  gap: 3rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 3rem;
 }
 
 .footerLinks a {
   color: var(--white);
   text-decoration: none;
-  font-size: 0.8rem;
-  opacity: 0.6;
-  transition: opacity 0.3s ease;
+  font-size: 0.85rem;
+  opacity: 0.5;
+  transition: var(--transition);
+  text-transform: uppercase;
+  letter-spacing: 2px;
 }
 
 .footerLinks a:hover {
   opacity: 1;
+  color: var(--accent);
 }
 
 @media (max-width: 768px) {
+  .nav {
+    padding: 1rem 0;
+  }
+  
   .logo {
-    font-size: 1.2rem;
+    font-size: 1.4rem;
+  }
+  
+  .footer {
+    padding: 6rem 1.2rem 8rem 1.2rem;
+  }
+  
+  .footerLinks {
+    flex-direction: column;
+    gap: 1.5rem;
   }
 }
