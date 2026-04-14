@@ -1,0 +1,48 @@
+.section {
+  background-color: var(--white);
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 3rem;
+  margin-top: 5rem;
+  position: relative;
+}
+
+.step {
+  position: relative;
+}
+
+.number {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--soft-pink);
+  margin-bottom: 0.5rem;
+  line-height: 1;
+}
+
+.line {
+  height: 2px;
+  background-color: var(--accent);
+  width: 50px;
+  margin-bottom: 1.5rem;
+}
+
+.step h3 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.step p {
+  color: var(--text-gray);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .steps {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}

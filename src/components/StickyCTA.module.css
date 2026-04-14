@@ -1,0 +1,38 @@
+.stickyWrapper {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  box-shadow: 0 -5px 20px rgba(0,0,0,0.1);
+  z-index: 1000;
+  display: none; /* Only show on mobile */
+}
+
+.ctaGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.ctaLink {
+  text-align: center;
+  padding: 1rem 0.5rem;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.whatsapp { background-color: #25D366; }
+.book { background-color: var(--primary); }
+.call { background-color: var(--accent); }
+
+@media (max-width: 768px) {
+  .stickyWrapper {
+    display: block;
+  }
+}

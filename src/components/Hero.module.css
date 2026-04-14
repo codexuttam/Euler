@@ -1,0 +1,66 @@
+.hero {
+  position: relative;
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.7), rgba(255, 255, 255, 0.4)), url('/hero.png');
+  background-size: cover;
+  background-position: center;
+  margin-top: 0;
+  padding-top: 6rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.content {
+  max-width: 600px;
+  animation: fadeIn 1s ease;
+}
+
+.title {
+  font-size: 3.5rem;
+  line-height: 1.1;
+  margin: 1rem 0;
+}
+
+.highlight {
+  color: var(--accent);
+  font-style: italic;
+}
+
+.description {
+  font-size: 1.1rem;
+  color: var(--text-gray);
+  margin-bottom: 2rem;
+  max-width: 500px;
+}
+
+.ctaGroup {
+  display: flex;
+  gap: 1rem;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 70vh;
+    padding-top: 4rem;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.6)), url('/hero.png');
+  }
+  
+  .title {
+    font-size: 2.5rem;
+  }
+  
+  .ctaGroup {
+    flex-direction: column;
+  }
+}

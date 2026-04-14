@@ -1,0 +1,29 @@
+.section {
+  background-color: var(--white);
+}
+
+.imageContainer {
+  margin-top: 3rem;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  display: inline-block;
+  max-width: 100%;
+}
+
+.image {
+  display: block;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.image:hover {
+  transform: scale(1.02);
+}
+
+.caption {
+  margin-top: 2rem;
+  color: var(--text-gray);
+  font-size: 0.9rem;
+  font-style: italic;
+}
